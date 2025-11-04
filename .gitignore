@@ -1,0 +1,7 @@
+client/node_modules
+server/.venv
+__pycache__/
+storage/
+data/
+.DS_Store
+Thumbs.db
